@@ -1,0 +1,155 @@
+{
+  "username": "FadhilAufa5",
+  "widgets": [
+    {
+      "name": "Wrapped-intro Widget",
+      "size": {
+        "width": 768,
+        "height": 190
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "zIndex": 1,
+      "visible": true,
+      "position": {
+        "x": 16,
+        "y": 16
+      },
+      "widgetId": "wrapped-intro",
+      "instanceId": "widget_1798444852977_0"
+    },
+    {
+      "name": "Wrapped-top-languages Widget",
+      "size": {
+        "width": 476,
+        "height": 340
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "zIndex": 2,
+      "visible": true,
+      "position": {
+        "x": 16,
+        "y": 222
+      },
+      "widgetId": "wrapped-top-languages",
+      "instanceId": "widget_1798444852977_1"
+    },
+    {
+      "name": "Wrapped-receipt Widget",
+      "size": {
+        "width": 276,
+        "height": 340
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "zIndex": 3,
+      "visible": true,
+      "position": {
+        "x": 508,
+        "y": 222
+      },
+      "widgetId": "wrapped-receipt",
+      "instanceId": "widget_1798444852977_2"
+    },
+    {
+      "name": "Wrapped-total-commits Widget",
+      "size": {
+        "width": 768,
+        "height": 210
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "zIndex": 4,
+      "visible": true,
+      "position": {
+        "x": 16,
+        "y": 578
+      },
+      "widgetId": "wrapped-total-commits",
+      "instanceId": "widget_1798444852977_3"
+    },
+    {
+      "name": "Wrapped-persona Widget",
+      "size": {
+        "width": 376,
+        "height": 250
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "zIndex": 5,
+      "visible": true,
+      "position": {
+        "x": 16,
+        "y": 804
+      },
+      "widgetId": "wrapped-persona",
+      "instanceId": "widget_1798444852977_4"
+    },
+    {
+      "name": "Wrapped-top-repo Widget",
+      "size": {
+        "width": 376,
+        "height": 250
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "zIndex": 6,
+      "visible": true,
+      "position": {
+        "x": 408,
+        "y": 804
+      },
+      "widgetId": "wrapped-top-repo",
+      "instanceId": "widget_1798444852977_5"
+    },
+    {
+      "name": "Wrapped-eras Widget",
+      "size": {
+        "width": 768,
+        "height": 244
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "zIndex": 7,
+      "visible": true,
+      "position": {
+        "x": 16,
+        "y": 1070
+      },
+      "widgetId": "wrapped-eras",
+      "instanceId": "widget_1798444852977_6"
+    }
+  ],
+  "globalStyles": {
+    "padding": 24,
+    "textColor": "#FFFFFF",
+    "themeMode": "dark",
+    "fontFamily": "'Inter Tight', 'Helvetica Neue', Arial, sans-serif",
+    "accentColor": "#C6F432",
+    "borderColor": "#2D0F59",
+    "borderRadius": 16,
+    "templateStyle": "wrapped",
+    "backgroundColor": "#0B0B0D"
+  },
+  "templateId": "wrapped",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1798445407775_kgfsy",
+    "updatedAt": "2026-12-28T08:10:13.009Z"
+  }
+}
