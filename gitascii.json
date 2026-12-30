@@ -97,25 +97,6 @@
       "instanceId": "widget_1798444852977_4"
     },
     {
-      "name": "Wrapped-top-repo Widget",
-      "size": {
-        "width": 376,
-        "height": 250
-      },
-      "config": {
-        "wrapLocale": "en"
-      },
-      "locked": false,
-      "zIndex": 6,
-      "visible": true,
-      "position": {
-        "x": 408,
-        "y": 804
-      },
-      "widgetId": "wrapped-top-repo",
-      "instanceId": "widget_1798444852977_5"
-    },
-    {
       "name": "Wrapped-eras Widget",
       "size": {
         "width": 768,
@@ -149,7 +130,7 @@
   "templateId": "wrapped",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798445407775_kgfsy",
-    "updatedAt": "2026-12-28T08:10:13.009Z"
+    "revision": "rev_1798636706544_g01jl",
+    "updatedAt": "2026-12-30T13:18:30.076Z"
   }
 }
